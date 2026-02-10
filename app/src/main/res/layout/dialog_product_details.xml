@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/dialogHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Details"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3" />
+
+        <TextView
+            android:id="@+id/dialogTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#444444"
+            android:gravity="center_vertical"
+            android:drawablePadding="12dp"
+            app:drawableStartCompat="@android:drawable/ic_menu_info_details"
+            app:drawableTint="#2196F3"
+            tools:text="iPhone 15 Pro Max" />
+
+        <TextView
+            android:id="@+id/dialogInstructor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="15sp"
+            android:textColor="#555555"
+            android:gravity="center_vertical"
+            android:drawablePadding="12dp"
+            app:drawableStartCompat="@android:drawable/ic_menu_set_as"
+            app:drawableTint="#2196F3"
+            tools:text="Brand: Apple" />
+
+        <TextView
+            android:id="@+id/dialogDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="15sp"
+            android:textColor="#555555"
+            android:gravity="center_vertical"
+            android:drawablePadding="12dp"
+            app:drawableStartCompat="@android:drawable/ic_menu_preferences"
+            app:drawableTint="#2196F3"
+            tools:text="Specs: 256GB, Blue" />
+
+        <TextView
+            android:id="@+id/dialogPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="15sp"
+            android:textColor="#555555"
+            android:gravity="center_vertical"
+            android:drawablePadding="12dp"
+            app:drawableStartCompat="@android:drawable/ic_menu_view"
+            app:drawableTint="#2196F3"
+            tools:text="Price: $1199.00" />
+
+        <TextView
+            android:id="@+id/dialogRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="15sp"
+            android:textColor="#555555"
+            android:gravity="center_vertical"
+            android:drawablePadding="12dp"
+            app:drawableStartCompat="@android:drawable/btn_star_big_on"
+            app:drawableTint="#2196F3"
+            tools:text="Rating: 4.9/5.0" />
+
+        <TextView
+            android:id="@+id/dialogStudents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="15sp"
+            android:textColor="#555555"
+            android:gravity="center_vertical"
+            android:drawablePadding="12dp"
+            app:drawableStartCompat="@android:drawable/ic_dialog_map"
+            app:drawableTint="#2196F3"
+            tools:text="In stock: 150" />
+
+        <TextView
+            android:id="@+id/dialogDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:lineSpacingExtra="4dp"
+            tools:text="The most powerful iPhone ever with titanium design and A17 Pro chip." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancel"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Close"
+                android:textColor="#2196F3" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEnroll"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Buy Now"
+                android:textColor="#2196F3" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
